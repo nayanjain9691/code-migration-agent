@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets (never commit)
+.env
+
+# Local run output (run records, recordings, checkpoints)
+runs/
+
+# Editor and local files
+.idea/
+.vscode/
+Claude outputs/
+.DS_Store
+
+# Private notes (never pushed)
+docs-personal/
