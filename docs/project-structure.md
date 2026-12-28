@@ -7,7 +7,12 @@ code-migration-agent/
 ├── .github/workflows/        # CI: lint, type-check, unit tests (v0 task #3)          [planned]
 ├── docs/                     # all planning and design docs (see docs/README.md)
 ├── docs-personal/            # private notes, git-ignored, never pushed
+├── config/
+│   ├── default.yaml          # all settings, committed (decision 011)
+│   └── config.local.yaml     # personal overrides, git-ignored
 ├── src/code_migration_agent/ # the agent's Python package
+│   ├── base.py               # StrictModel: shared base that rejects unknown fields
+│   ├── config.py             # settings loader and secrets (decision 011)
 │   ├── agent/                # orchestrator graph and agents (Planner, Fixer, Reviewer)
 │   ├── tools/                # tools the agent calls: read/search/edit files, build, test, git
 │   ├── retrieval/            # code understanding: tree-sitter chunking, symbol + vector search, re-ranking (v2)
@@ -27,13 +32,13 @@ code-migration-agent/
 │   └── fixtures/recordings/  # recorded LLM responses used by unit tests (v0 task #26)  [planned]
 ├── runs/                     # local run records, recordings, checkpoints (git-ignored)  [planned]
 ├── scripts/                  # one-off helpers (setup, data download, reports)
-├── .env.example              # names of required env vars, no values (v0 task #2)       [planned]
+├── .env.example              # names of required env vars, no values
 ├── .env                      # local secrets, git-ignored, never committed
 ├── .gitignore                # .env, .venv/, .idea/, runs/ …
 ├── .python-version           # Python 3.12 (uv)
 ├── pyproject.toml            # dependencies and project config (uv)
 ├── uv.lock                   # locked dependency versions (commit it)
-├── LICENSE                   # MIT (decision 010, v0 task #2)                           [planned]
+├── LICENSE                   # MIT (decision 010)
 └── README.md                 # public-facing project intro (v0 task #28)
 ```
 

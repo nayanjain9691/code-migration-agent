@@ -175,9 +175,10 @@ See [components: adapter interfaces](components.md#adapter-interfaces) and [deci
 | [008 Verification and budgets](../06-decisions/008-verification-and-budgets.md) | accepted | Verify step, guardrails/ |
 | [009 Version sequencing](../06-decisions/009-version-sequencing.md) | accepted | Recipe in v0 (solid), evals before retrieval |
 | [010 Licensing](../06-decisions/010-licensing.md) | accepted | Repo selection (licence filter), our repo's LICENSE |
+| [011 Configuration](../06-decisions/011-configuration.md) | accepted | Settings for every component; secrets only from env |
 
 ## 7. Still open
-- To decide while building v0: prompt versioning (backlog-v0-03, task #21), config management (backlog-v0-04, task #2), testing the agent's code (backlog-v0-05, task #26); provider client library (task #14)
+- To decide while building v0: prompt versioning (backlog-v0-03, task #21), testing the agent's code (backlog-v0-05, task #26); provider client library (task #14)
 - LangGraph node boundaries and exact state fields (schema direction set by [006](../06-decisions/006-run-state-and-checkpointing.md))
 - Sync CLI run vs queue + workers (v4, backlog-v4-03)
 - All other deferred items: [decision backlog](../06-decisions/decision-backlog.md)

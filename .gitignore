@@ -9,8 +9,9 @@ wheels/
 # Virtual environments
 .venv
 
-# Secrets (never commit)
+# Secrets and personal overrides (never commit)
 .env
+config/config.local.yaml
 
 # Local run output (run records, recordings, checkpoints)
 runs/
@@ -23,3 +24,9 @@ Claude outputs/
 
 # Private notes (never pushed)
 docs-personal/
+
+# Tool caches
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
