@@ -1,0 +1,24 @@
+# Default settings for the code-migration agent (decision 011).
+# Personal overrides: config/config.local.yaml (git-ignored).
+# One-off overrides: env vars like CMA_LLM__MODE=live, or CLI flags.
+# Secrets (API keys) never go here: they come from env or .env.
+
+llm:
+  provider: gemini            # gemini | groq | deepseek | anthropic (decision 007)
+  model: gemini-flash-latest
+  mode: replay                # replay | record | live
+
+budgets:                      # decision 008
+  per_run:
+    attempts: 5
+    minutes: 15
+    tokens: 300000
+    cost_usd: 1.0             # paid providers only
+  no_progress:
+    same_error_repeats: 2
+    attempts_without_fewer_failures: 2
+  monthly_cap_usd: 10         # paid providers only
+
+paths:
+  runs_dir: runs
+  recordings_dir: runs/recordings

@@ -13,7 +13,7 @@ Running the system: deployment and observability. Tools: [tech-stack.md](tech-st
 3. **Sandbox execution:** v0–v3 local Docker ([why and how](../02-design/components.md#sandbox-sandbox-why-and-how)); hosted: Docker on own VM vs hosted sandbox (E2B) vs Kubernetes jobs. **Open decision** (backlog-v4-02)
 4. **Hosting and cost:** single cheap VM vs serverless containers (Fly.io, Cloud Run) vs Kubernetes. **Open decision**
 5. **CI/CD:** GitHub Actions for lint, tests, eval regression; app deploys
-6. **Config and secrets:** env vars (local `.env`, git-ignored; `.env.example` lists names only), scoped GitHub tokens, LLM keys; nothing in repo
+6. **Config and secrets:** settings in `config/default.yaml` (+ git-ignored `config/config.local.yaml`); secrets only from env vars (local `.env`, git-ignored; `.env.example` lists names only): scoped GitHub tokens, LLM keys; nothing in repo ([011](../06-decisions/011-configuration.md))
 7. **Observability:** see [below](#observability)
 8. **Scaling and limits:** concurrent jobs, LLM rate limits, per-user budgets, job timeouts
 9. **Security:** API auth, per-run isolation, abuse protection on public demo

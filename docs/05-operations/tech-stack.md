@@ -8,6 +8,7 @@
 | LLM providers via the wrapper: Gemini (free tier, default for building), Groq (free backup), DeepSeek V4 Flash (evals), Claude (optional) | LLMs | Free-first tiers keep cost near zero; switching is config ([007](../06-decisions/007-tools-permissions-and-llm-wrapper.md#llm-provider-backlog-v0-06)). Provider client library (e.g. LiteLLM or LangChain chat models) chosen when building. |
 | Pydantic | Structured outputs | Typed tool inputs/outputs, run state, plans and migration specs; rejects malformed data. |
 | PyYAML | Spec and config files | Loads migration specs and config with `yaml.safe_load` (never plain `yaml.load` on untrusted input). |
+| pydantic-settings | Secrets | Reads API keys from env or `.env` as `SecretStr`, so they never show in logs ([011](../06-decisions/011-configuration.md)). |
 | tree-sitter (+ Java grammar) | Code parsing | Chunks code by class/method for retrieval; finds symbols without regex hacks. |
 | ripgrep | Code search | Fast exact-match search; often beats embeddings for code. |
 | Qdrant (or pgvector) | Vector store | Semantic search over code chunks and migration guides. Choice open, see [`06-decisions/003`](../06-decisions/003-stack-choices.md). |

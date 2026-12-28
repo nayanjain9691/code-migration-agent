@@ -11,7 +11,7 @@ Every deferred decision, with the version where it gets decided in depth.
 | backlog-v0-01 | v0 | Recipe step placement | Before agent · agent-chosen | **Decided:** recipe runs before the Fixer ([009](009-version-sequencing.md)) | v0 | Yes | ✅ Resolved | [009](009-version-sequencing.md#decision) |
 | backlog-v0-02 | v0 | Migration spec format | YAML · Python class · pure YAML | YAML + small Python hooks | v0 | Yes | ✅ Resolved | [004](004-core-vs-adapters.md#migration-spec-format-backlog-v0-02) |
 | backlog-v0-03 | v0 | Prompt versioning | Files with versions | Files ([007](007-tools-permissions-and-llm-wrapper.md)) | v0 task #21 | Yes | Open | — |
-| backlog-v0-04 | v0 | Config management | Env + YAML | Env + YAML | v0 task #2 | Yes | Open | — |
+| backlog-v0-04 | v0 | Config management | Env only · YAML + env for secrets · TOML in pyproject | YAML file + env for secrets | v0 task #2 | Yes | ✅ Resolved | [011](011-configuration.md) |
 | backlog-v0-05 | v0 | Testing the agent's own code | Unit + recorded LLM responses | Unit tests with replay recordings as fixtures ([007](007-tools-permissions-and-llm-wrapper.md#llm-call-modes-replay-record-live-backlog-v0-09)) | v0 task #26 | Yes | Open | — |
 | backlog-v0-06 | v0 | LLM provider | Gemini free · Groq free · OpenRouter free · cheap open (DeepSeek) · Claude · local | Free-first tiers: Gemini free (dev), DeepSeek V4 Flash (evals), Claude optional | v0 | Yes | ✅ Resolved | [007](007-tools-permissions-and-llm-wrapper.md#llm-provider-backlog-v0-06) |
 | backlog-v0-07 | v0 | Per-run budget | Tight · moderate · generous | 5 attempts · 15 min · 300K tokens · $1 (paid only) + no-progress stop | v0 | Yes | ✅ Resolved | [008](008-verification-and-budgets.md#per-run-budget-backlog-v0-07) |
